@@ -1,0 +1,512 @@
+﻿csv_nom_brut;csv_email;match_type;match_score_%;sf_nom;sf_prenom;sf_email;cd_med_vee;cd_rpps;au_dessus_seuil;rang_candidat
+UroPACA24;;NOM;47.6;Urosevic;Zoran;non collecte;V4TZ00000VK0Q9I;10004009899;False;1
+Type présence NOM Prénom Spécialité Ville ou Société;;NOM;58.8;Ville;Noemie;non collecte;V4TZ04ASG5D3FVH;10109079110;False;1
+SPÉCIALISTE ARCHIER Aurélien Médecin nucléaire TOULON;;NOM;100.0;Archier;Aurelien;non collecte;V4TZ000013H9N9A;10100833275;True;1
+SPÉCIALISTE ARCHIER Aurélien Médecin nucléaire TOULON;;NOM;80.0;Bau;Aurelien;non collecte;V4TZ00001AIQ26V;10006059348;True;2
+SPÉCIALISTE BRENOT-ROSSI Isabelle Médecin nucléaire MARSEILLE;;NOM;100.0;Brenot Rossi;Isabelle;brenotrossii@ipc.unicancer.fr;V4TZ00000UY51K8;10003362927;True;1
+SPÉCIALISTE BRENOT-ROSSI Isabelle Médecin nucléaire MARSEILLE;;NOM;84.2;Ma;Isabelle;non collecte;V4TZ00001EMU84D;10103139977;True;2
+SPÉCIALISTE BRENOT-ROSSI Isabelle Médecin nucléaire MARSEILLE;;NOM;80.0;Roy;Isabelle;non collecte;V4TZ000019DA3FJ;956893119;True;3
+SPÉCIALISTE CARRIER Patricia Médecin nucléaire TOULON;;NOM;100.0;Carrier;Patricia;non collecte;V4TZ00000UY63LN;10003916409;True;1
+SPÉCIALISTE CARRIER Patricia Médecin nucléaire TOULON;;NOM;80.0;Tom;Patricia;non collecte;V4TZ0000184DEP7;;True;2
+SPÉCIALISTE CARRIER Patricia Médecin nucléaire TOULON;;NOM;80.0;Tom;Patricia;non collecte;V4TZ000018EXIJH;9B6282120;True;3
+SPÉCIALISTE CHARDIN David Médecin nucléaire NICE;;NOM;100.0;Chardin;David;non collecte;V4TZ00000VK0YB3;10101567989;True;1
+SPÉCIALISTE AUBERGER Benjamin Oncologue BREST;;NOM;100.0;Auberger;Benjamin;benjamin.auberger@chu-brest.fr;V4TZ00000UY9I1F;10101051281;True;1
+SPÉCIALISTE BAUMGAERTNER Isabelle Oncologue LA SEYNE SUR MER;;NOM;100.0;Baumgaertner;Isabelle;isabelle.baumgaertner@aphp.fr;V4TZ00000UY5NU0;10004042734;True;1
+SPÉCIALISTE BAUMGAERTNER Isabelle Oncologue LA SEYNE SUR MER;;NOM;81.5;La Cour;Isabelle;isablacour@gmail.com;V4TZ00000UY658G;10003095758;True;2
+SPÉCIALISTE BAUMGAERTNER Isabelle Oncologue LA SEYNE SUR MER;;NOM;80.0;Sec;Isabelle;non collecte;V4TZ00000UY9U7B;10002095981;True;3
+SPÉCIALISTE BERDAH Jean-François Oncologue AJACCIO;;NOM;100.0;Francois;Jean;non collecte;V4TZ000019DEJP0;10006159890;True;1
+SPÉCIALISTE BERDAH Jean-François Oncologue AJACCIO;;NOM;100.0;Jean;Francois;non collecte;V4TZ000013F3XRO;10100939627;True;2
+SPÉCIALISTE BERDAH Jean-François Oncologue AJACCIO;;NOM;100.0;Jean;Francois;non collecte;V4TZ00000UY9ST0;10000779339;True;3
+SPÉCIALISTE BORCHIELLINI Delphine Oncologue NICE;;NOM;100.0;Borchiellini;Delphine;delphine.borchiellini@nice.unicancer.fr;V4TZ00000UY7Z7J;10100404945;True;1
+SPÉCIALISTE BORCHIELLINI Delphine Oncologue NICE;;NOM;84.2;Bo;Delphine;non collecte;V4TZ04ASGBWV93N;;True;2
+SPÉCIALISTE BORCHIELLINI Delphine Oncologue NICE;;NOM;82.8;Borchiellini;Paul;non collecte;V4TZ00001AYNQYA;10101512621;True;3
+SPÉCIALISTE BOUDIN Laurys Oncologue TOULON;;NOM;100.0;Boudin;Laurys;laurys84@hotmail.com;V4TZ00000UY9JBE;10101144813;True;1
+SPÉCIALISTE BOUJNAH Ryma Oncologue NICE;;NOM;100.0;Boujnah;Ryma;non collecte;V4TZ04ASG6IMURM;10110752655;True;1
+SPÉCIALISTE CASSUTO Ophélie Oncologue NICE;;NOM;100.0;Cassuto;Ophélie;drcassuto@yahoo.com;V4TZ00000UY5XZZ;10100568566;True;1
+SPÉCIALISTE CORNILLON Pierre Oncologue SAINT-ÉTIENNE;;NOM;100.0;Pierre;Etienne;non collecte;V4TZ00001848WQJ;;True;1
+SPÉCIALISTE CORNILLON Pierre Oncologue SAINT-ÉTIENNE;;NOM;100.0;Pierre;Etienne;non collecte;V4TZ000019DAAFP;946068921;True;2
+SPÉCIALISTE CORNILLON Pierre Oncologue SAINT-ÉTIENNE;;NOM;100.0;Cornillon;Pierre;pierre.cornillon@chuse.fr;V4TZ00000UY8F09;10100671741;True;3
+SPÉCIALISTE DUPUY Laura Oncologue TOULON;;NOM;100.0;Dupuy;Laura;lauradupuyjtm@gmail.com;V4TZ00000UY5UWW;10003119558;True;1
+SPÉCIALISTE DUPUY Laura Oncologue TOULON;;NOM;100.0;Dupuy;Laura;non collecte;V4TZ00001G56UHL;10108224923;True;2
+SPÉCIALISTE DUPUY Laura Oncologue TOULON;;NOM;100.0;Dupuy;Laura;non collecte;V4TZ04ASGBPNVHF;10110107603;True;3
+SPÉCIALISTE EL DEMERY Mounira Oncologue SIX-FOURS-LES-PLAGES;;NOM;100.0;El Demery;Mounira;mounira.eldemery@uneos.fr;V4TZ00000UY7L68;10100188837;True;1
+SPÉCIALISTE FLÉCHON Aude Oncologue LYON;;NOM;100.0;Flechon;Aude;aude.flechon@lyon.unicancer.fr;V4TZ00000UY6KHW;10003105987;True;1
+SPÉCIALISTE FLIPPOT Ronan Oncologue PARIS;;NOM;100.0;Flippot;Ronan;ronan.flippot@gustaveroussy.fr;V4TZ00000UY9CM1;10100970515;True;1
+SPÉCIALISTE GARGOURA Asma Oncologue PAU;;NOM;100.0;Gargoura;Asma;asmagargoura@gmail.com;V4TZ00001H59CPM;10108766592;True;1
+SPÉCIALISTE GRAVIS Gwenaëlle Oncologue MARSEILLE;;NOM;82.1;Gravis-Mescam;Gwenaelle;gravisg@ipc.unicancer.fr;V4TZ00000UY6HAI;10003371217;True;1
+SPÉCIALISTE GUERIN Mathilde Oncologue MARSEILLE;;NOM;100.0;Guerin;Mathilde;guerinm2@ipc.unicancer.fr;V4TZ00000UY8ZLY;10101225778;True;1
+SPÉCIALISTE GUERIN Mathilde Oncologue MARSEILLE;;NOM;100.0;Guerin;Mathilde;non collecte;V4TZ00000YDXZZJ;10101648995;True;2
+SPÉCIALISTE GUERIN Mathilde Oncologue MARSEILLE;;NOM;100.0;Guerin;Mathilde;non collecte;V4T00000001T397;10108829770;True;3
+SPÉCIALISTE HANNOUN Edel Oncologue NICE;;NOM;73.7;Hannoun;Eden;non collecte;V4TZ04ASGAPW0QN;10108433151;False;1
+SPÉCIALISTE HOCH Benjamin Oncologue MOUGINS;;NOM;100.0;Hoch;Benjamin;b.hoch@cac-mougins.fr;V4TZ00000UY84LQ;10100075620;True;1
+SPÉCIALISTE HUYNH Thanh Oncologue MARSEILLE;;NOM;81.5;Huynh;Thanh Khoa;htkhtk13@hotmail.fr;V4TZ00000UY7H3V;10100175925;True;1
+SPÉCIALISTE KERBAGE Fouad Oncologue TOULON;;NOM;100.0;Kerbage;Fouad;fouad.kerbage@clinique-st-jean.fr;V4TZ00000VK0DKP;10108630913;True;1
+SPÉCIALISTE LE BOURGEOIS Thibault Oncologue NICE;;NOM;100.0;Le Bourgeois;Thibault;thibault.lebourgeois@nice.unicancer.fr;V4TZ00000UY6WY9;10100913242;True;1
+SPÉCIALISTE LE BOURGEOIS Thibault Oncologue NICE;;NOM;88.0;Le Du;Thibault;non collecte;V4TZ00001AIQ1H0;10006125438;True;2
+SPÉCIALISTE LE BOURGEOIS Thibault Oncologue NICE;;NOM;84.6;Le Gac;Thibault;non collecte;V4TZ00001AIO6T4;10005338750;True;3
+SPÉCIALISTE LE ROUX Anaëlle Oncologue TOULON;;NOM;100.0;Le Roux;Anaëlle;non collecte;V4TZ00001CHXF9X;10102056479;True;1
+SPÉCIALISTE LE ROUX Anaëlle Oncologue TOULON;;NOM;100.0;Le Roux;Anaëlle;non collecte;V4TZ00000YDY4EE;;True;2
+SPÉCIALISTE LE ROUX Anaëlle Oncologue TOULON;;NOM;83.3;Le Dez;Anaelle;non collecte;V4TZ000019DAT5T;10105174550;True;3
+SPÉCIALISTE OUDARD Stéphane Oncologue PARIS;;NOM;100.0;Paris;Stephane;non collecte;V4TZ00001AIO2L8;10005465082;True;1
+SPÉCIALISTE OUDARD Stéphane Oncologue PARIS;;NOM;100.0;Oudard;Stéphane;stephane.oudard@aphp.fr;V4TZ00000UY9L3S;10000550896;True;2
+SPÉCIALISTE OUDARD Stéphane Oncologue PARIS;;NOM;84.2;Do;Stephane;non collecte;V4TZ000018ZHR8C;10104287452;True;3
+SPÉCIALISTE PATIENT Matthieu Oncologue TOULON;;NOM;100.0;Patient;Matthieu;non collecte;V4TZ00000UY8Q5J;10101731023;True;1
+SPÉCIALISTE PIECHAUD Thierry Oncologue BORDEAUX;;NOM;100.0;Piechaud;Thierry;pthpiechaud@hotmail.fr;V4TZ00000UY6L1S;10002769999;True;1
+SPÉCIALISTE RAHAL Chahinez Oncologue AIX-EN-PROVENCE;;NOM;100.0;Rahal;Chahinez;chahinez.rahal@ch-salon.fr;V4TZ00000UY9F2S;10100794121;True;1
+SPÉCIALISTE RAICHON-PATRU Géraldine Oncologue BOURG-EN-BRESSE;;NOM;100.0;Raichon-Patru;Géraldine;graichonpatru@ch-bourg01.fr;V4TZ00000UY8IAO;10002176310;True;1
+SPÉCIALISTE RAICHON-PATRU Géraldine Oncologue BOURG-EN-BRESSE;;NOM;81.8;Avy;Géraldine;non collecte;V4TZ00000VK0QAP;10003974820;True;2
+SPÉCIALISTE RAICHON-PATRU Géraldine Oncologue BOURG-EN-BRESSE;;NOM;81.8;Bon;Géraldine;non collecte;V4TZ00000UY5WYC;10100398600;True;3
+SPÉCIALISTE ROMEO Émilie Oncologue TOULON;;NOM;100.0;Romeo;Emilie;non collecte;V4TZ000018ZHPMU;10103662515;True;1
+SPÉCIALISTE ROMEO Émilie Oncologue TOULON;;NOM;100.0;Romeo;Emilie;non collecte;V4TZ0000184AFSF;;True;2
+SPÉCIALISTE ROMEO Émilie Oncologue TOULON;;NOM;100.0;Romeo;Emilie;emilieromeo@hotmail.com;V4TZ00001IKYSZ6;10005233571;True;3
+SPÉCIALISTE ROUBAUD Guilhem Oncologue BORDEAUX;;NOM;100.0;Roubaud;Guilhem;g.roubaud@bordeaux.unicancer.fr;V4TZ00000UY7P1Z;10100122547;True;1
+SPÉCIALISTE SCHLÜRMANN Friederike Oncologue BREST;;NOM;100.0;Schlürmann;Friederike;friederike.schlurmann@chu-brest.fr;V4TZ00000UY9W1G;10005159198;True;1
+SPÉCIALISTE USDIN Nita Oncologue HYÈRES LES PALMIERS;;NOM;100.0;Usdin;Nita;nita.usdin@clinique-sainte-marguerite.fr;V4TZ00000UY9I19;10101184348;True;1
+SPÉCIALISTE VANDERPERRE Guillaume Oncologue TOULON;;NOM;100.0;Vanderperre;Guillaume;non collecte;V4TZ00000UY95B5;10101383197;True;1
+SPÉCIALISTE VANDERPERRE Guillaume Oncologue TOULON;;NOM;81.8;Gey;Guillaume;non collecte;V4TZ00000UY7I3W;10008315904;True;2
+SPÉCIALISTE VANDERPERRE Guillaume Oncologue TOULON;;NOM;81.8;Nou;Guillaume;non collecte;V4TZ000015VB0WN;;True;3
+SPÉCIALISTE VANO Yann-Alexandre Oncologue PARIS;;NOM;100.0;Vano;Yann-Alexandre;yann.vano@aphp.fr;V4TZ00000UY7AUZ;10100403939;True;1
+SPÉCIALISTE VANO Yann-Alexandre Oncologue PARIS;;NOM;100.0;Paris;Yann;non collecte;V4TZ000018EXEYX;10102826038;True;2
+SPÉCIALISTE VANO Yann-Alexandre Oncologue PARIS;;NOM;100.0;Paris;Alexandre;non collecte;V4TZ00000UY7PV6;10100179307;True;3
+SPÉCIALISTE VICIER Cécile Oncologue MARSEILLE;;NOM;100.0;Vicier;Cécile;vicierc@ipc.unicancer.fr;V4TZ00000UY9DXX;10101727336;True;1
+https://d.docs.live.net/8e9ea45e9921cdc4/OncoUrovar 2024/UroPACA24;;NOM;43.8;Urhe de Ezcurra;Céline;non collecte;V4TZ00000UY903U;10000472109;False;1
+UroPACA24;;NOM;47.6;Urosevic;Zoran;non collecte;V4TZ00000VK0Q9I;10004009899;False;1
+Type présence NOM Prénom Spécialité Ville ou Société;;NOM;58.8;Ville;Noemie;non collecte;V4TZ04ASG5D3FVH;10109079110;False;1
+SPÉCIALISTE SALEM Meriem Oncologue DRAGUIGNAN;;NOM;100.0;Salem;Meriem;meriem.salem@ch-draguignan.fr;V4TZ00001I0CNS4;;True;1
+SPÉCIALISTE AMBROSETTI Damien Pathologiste Nice;;NOM;100.0;Ambrosetti;Damien;non collecte;V4TZ00000UY7HHA;10100446789;True;1
+SPÉCIALISTE CALVO Jessica Pathologiste TOULON;;NOM;100.0;Calvo;Jessica;non collecte;V4TZ00000VK0L91;10100674380;True;1
+SPÉCIALISTE CHETAILLE Bruno Pathologiste TOULON;;NOM;100.0;Chetaille;Bruno;non collecte;V4TZ00000YDXWVZ;10003429841;True;1
+SPÉCIALISTE CORBY Sébastien Pathologiste TOULON;;NOM;100.0;Corby;Sébastien;non collecte;V4TZ00000YDXWXD;10002403466;True;1
+SPÉCIALISTE CORBY Sébastien Pathologiste TOULON;;NOM;81.8;Rey;Sébastien;non collecte;V4TZ000011GJEP0;10104551519;True;2
+SPÉCIALISTE LACOSTE-COLLIN Laëtitia Pathologiste TOULOUSE;;NOM;88.5;Lacoste-Collin;Marie-Laetitia;non collecte;V4TZ00000VK0NMV;10002909215;True;1
+SPÉCIALISTE LACOSTE-COLLIN Laëtitia Pathologiste TOULOUSE;;NOM;80.0;Vey;Laëtitia;non collecte;V4TZ0000184CNKX;;True;2
+SPÉCIALISTE LACOSTE-COLLIN Laëtitia Pathologiste TOULOUSE;;NOM;80.0;Bel;Laetitia;non collecte;V4TZ000018ZI0Q4;10107363664;True;3
+SPÉCIALISTE MARTIN Laurence Pathologiste TOULON;;NOM;100.0;Martin;Laurence;non collecte;V4TZ00000VMX6V1;10000890789;True;1
+SPÉCIALISTE MARTIN Laurence Pathologiste TOULON;;NOM;100.0;Martin;Laurence;non collecte;V4TZ00001F30VLL;;True;2
+SPÉCIALISTE MARTIN Laurence Pathologiste TOULON;;NOM;100.0;Martin;Laurence;non collecte;V4TZ000019DCHKS;936954866;True;3
+SPÉCIALISTE RAOUX Delphine Pathologiste TOULON;;NOM;100.0;Raoux;Delphine;non collecte;V4TZ00000YDXWN1;10005172274;True;1
+SPÉCIALISTE RAOUX Delphine Pathologiste TOULON;;NOM;80.0;Nal;Delphine;non collecte;V4TZ00001846R3X;;True;2
+SPÉCIALISTE RAOUX Delphine Pathologiste TOULON;;NOM;80.0;Mas;Delphine;non collecte;V4TZ000018ZI5VU;10107170762;True;3
+SPÉCIALISTE TERRIER Jean-Pierre Pathologiste TOULON;;NOM;100.0;Terrier;Jean Pierre;non collecte;V4TZ000018ZEXTG;10102445458;True;1
+SPÉCIALISTE TERRIER Jean-Pierre Pathologiste TOULON;;NOM;100.0;Terrier;Jean-Pierre;non collecte;V4TZ00000YDXWUK;10003917399;True;2
+SPÉCIALISTE TERRIER Jean-Pierre Pathologiste TOULON;;NOM;100.0;Toulon;Pierre;non collecte;V4TZ00000UY906D;10004356308;True;3
+SPÉCIALISTE CORREAS Jean-Michel Radiologue PARIS;;NOM;100.0;Paris;Michel;non collecte;V4TZ000019DDDPJ;496912486;True;1
+SPÉCIALISTE CORREAS Jean-Michel Radiologue PARIS;;NOM;100.0;Michel;Jean;non collecte;V4TZ00000UY5SUH;10002980349;True;2
+SPÉCIALISTE CORREAS Jean-Michel Radiologue PARIS;;NOM;100.0;Michel;Jean;non collecte;V4TZ00000VJZOQW;10002886876;True;3
+SPÉCIALISTE LA FOLIE Trevor Radiologue TOULON;;NOM;100.0;La Folie;Trevor;non collecte;V4TZ00000UY76ES;10004982814;True;1
+SPÉCIALISTE ROCHER Laurence Radiologue PARIS;;NOM;100.0;Rocher;Laurence;non collecte;V4TZ000018ZHOT4;10102656211;True;1
+SPÉCIALISTE ROCHER Laurence Radiologue PARIS;;NOM;100.0;Paris;Laurence;non collecte;V4TZ000018ZFM0B;10102412201;True;2
+SPÉCIALISTE ROCHER Laurence Radiologue PARIS;;NOM;100.0;Paris;Laurence;non collecte;V4TZ000011GJPH5;10001111680;True;3
+SPÉCIALISTE VALENTIN Christian Radiologue HYÈRES LES PALMIERS;;NOM;78.3;Levy;Christian;non collecte;V4TZ00000UY5HD9;10002053378;False;1
+SPÉCIALISTE BARRET Médéric Radiothérapeute NICE;;NOM;100.0;Barret;Médéric;non collecte;V4TZ00001BKKGT8;10107442252;True;1
+SPÉCIALISTE BEDNAREK Coraline Radiothérapeute TOULON;;NOM;100.0;Bednarek;Coraline;coraline.bednarek2@gmail.com;V4TZ00000UY9BEW;10100676138;True;1
+SPÉCIALISTE BLANCHARD Pierre Radiothérapeute PARIS;;NOM;100.0;Blanchard;Pierre;non collecte;V4TZ00000UY6HJT;10002570330;True;1
+SPÉCIALISTE BLANCHARD Pierre Radiothérapeute PARIS;;NOM;100.0;Blanchard;Pierre;non collecte;V4TZ000019DAQ5V;10107779810;True;2
+SPÉCIALISTE BLANCHARD Pierre Radiothérapeute PARIS;;NOM;100.0;Blanchard;Pierre;non collecte;V4TZ0000184ED9E;;True;3
+SPÉCIALISTE BROUDIC Morgane Radiothérapeute TOULON;;NOM;78.9;Guibert-Broudic;Morgane;morgane.guibertbroudic@croix-rouge.fr;V4TZ00000VJZ13C;10100998078;False;1
+SPÉCIALISTE CHAPET Olivier Radiothérapeute LYON;;NOM;100.0;Chapet;Olivier;olivier.chapet@chu-lyon.fr;V4TZ00000VJZU1F;10003103016;True;1
+SPÉCIALISTE CHAPET Olivier Radiothérapeute LYON;;NOM;100.0;Lyon;Olivier;non collecte;V4TZ00000UY9PL3;10002562030;True;2
+SPÉCIALISTE CHAPET Olivier Radiothérapeute LYON;;NOM;82.8;Lyon Caen;Olivier;non collecte;V4TZ00000UY9C3T;10000210509;True;3
+SPÉCIALISTE CLAREN-MERCATI Audrey Radiothérapeute NICE;;NOM;100.0;Claren Mercati;Audrey;audrey.claren@chu-nice.com;V4TZ00000UY9KW2;10100923746;True;1
+SPÉCIALISTE COURTAULT Flora Radiothérapeute NICE;;NOM;75.0;Courtault-deslandes;Flora;flora.courtault-deslandes@nice.unicancer.fr;V4TZ00000VJZM9Q;10101443140;False;1
+SPÉCIALISTE DEJEAN Romain Radiothérapeute TOULON;;NOM;100.0;Dejean;Romain;romain.dejean@croix-rouge.fr;V4TZ00000VJZ1NW;10100955235;True;1
+SPÉCIALISTE DUBERGÉ Thomas Radiothérapeute TOULON;;NOM;100.0;Duberge;Thomas;tduberge@yahoo.fr;V4TZ00000UY5VS7;10100286045;True;1
+SPÉCIALISTE GAUMIER Annabelle Radiothérapeute MONTÉLIMAR;;NOM;100.0;Gaumier;Annabelle;annabelle.gaumier@ghpp.fr;V4TZ00000UY5OTS;10100543189;True;1
+SPÉCIALISTE GAUMIER Annabelle Radiothérapeute MONTÉLIMAR;;NOM;81.8;Ray;Annabelle;non collecte;V4TZ0000184DEYA;;True;2
+SPÉCIALISTE GAUMIER Annabelle Radiothérapeute MONTÉLIMAR;;NOM;81.8;Ray;Annabelle;non collecte;V4TZ000019DBAH7;756561221;True;3
+SPÉCIALISTE GÉNEAU DE LAMARLIÈRE Marion Radiothérapeute NICE;;NOM;100.0;Géneau De Lamarlière;Marion;non collecte;V4TZ00000VJZ9TA;10101502556;True;1
+SPÉCIALISTE GÉNEAU DE LAMARLIÈRE Marion Radiothérapeute NICE;;NOM;90.9;Géneau de Lamarlière;Léa;non collecte;V4TZ04ASGD4VTN9;10102206314;True;2
+SPÉCIALISTE GÉNEAU DE LAMARLIÈRE Marion Radiothérapeute NICE;;NOM;88.9;Geneau De Lamarliere;Aude;non collecte;V4TZ000019D91W9;336009766;True;3
+SPÉCIALISTE GROSS Emmanuel Radiothérapeute MARSEILLE;;NOM;100.0;Gross;Emmanuel;drgross@free.fr;V4TZ00000UY6P0Q;10100085603;True;1
+SPÉCIALISTE GROSS Emmanuel Radiothérapeute MARSEILLE;;NOM;80.0;Rat;Emmanuel;non collecte;V4TZ00000UY83VV;10002074291;True;2
+SPÉCIALISTE GROSS Emmanuel Radiothérapeute MARSEILLE;;NOM;80.0;Mas;Emmanuel;non collecte;V4TZ000011GJAXW;10100071116;True;3
+SPÉCIALISTE GUET Saada Radiothérapeute PARIS;;NOM;100.0;Guet;Saada;drguetsaada@hotmail.fr;V4TZ00000UY6WMR;10101065521;True;1
+SPÉCIALISTE HANNOUN-LEVI Jean-Michel Radiothérapeute NICE;;NOM;100.0;Hannoun-Levi;Jean-Michel;jean-michel.hannoun-levi@nice.unicancer.fr;V4TZ00000UY7ZNW;10003370995;True;1
+SPÉCIALISTE HANNOUN-LEVI Jean-Michel Radiothérapeute NICE;;NOM;100.0;Michel;Jean;non collecte;V4TZ00000UY6BEE;10001126365;True;2
+SPÉCIALISTE HANNOUN-LEVI Jean-Michel Radiothérapeute NICE;;NOM;100.0;Michel;Jean;non collecte;V4TZ000019D9ONA;686148719;True;3
+SPÉCIALISTE HENNEQUIN Christophe Radiothérapeute PARIS;;NOM;100.0;Paris;Christophe;non collecte;V4TZ000019DESWH;726097223;True;1
+SPÉCIALISTE HENNEQUIN Christophe Radiothérapeute PARIS;;NOM;100.0;Paris;Christophe;non collecte;V4TZ00000VJZZ2K;10001918795;True;2
+SPÉCIALISTE HENNEQUIN Christophe Radiothérapeute PARIS;;NOM;100.0;Hennequin;Christophe;non collecte;V4TZ00000VJZ126;10000475276;True;3
+SPÉCIALISTE KHOURY Cédric Radiothérapeute TOULON;;NOM;100.0;Khoury;Cedric;non collecte;V4TZ00000UY6BVU;10100159283;True;1
+SPÉCIALISTE KLAUSNER Guillaume Radiothérapeute BASTIA;;NOM;100.0;Klausner;Guillaume;guillaume.klausner@che-nice.com;V4TZ00000UY8YBB;10101186335;True;1
+SPÉCIALISTE KLAUSNER Guillaume Radiothérapeute BASTIA;;NOM;81.8;Bar;Guillaume;non collecte;V4TZ0000184840E;;True;2
+SPÉCIALISTE KLAUSNER Guillaume Radiothérapeute BASTIA;;NOM;81.8;Guillaume;Luc;non collecte;V4TZ00000UY6WR8;10007624918;True;3
+SPÉCIALISTE LESCHI-ANSEL Delphine Radiothérapeute AJACCIO;;NOM;100.0;Leschi;Delphine;delphine.leschi@ch-castelluccio.fr;V4TZ00000UY5UWG;10003986576;True;1
+SPÉCIALISTE LESCHI-ANSEL Delphine Radiothérapeute AJACCIO;;NOM;100.0;Ansel;Delphine;non collecte;V4TZ0000184C389;;True;2
+SPÉCIALISTE LESCHI-ANSEL Delphine Radiothérapeute AJACCIO;;NOM;100.0;Ansel;Delphine;non collecte;V4TZ000018ZFEWO;386844575;True;3
+SPÉCIALISTE LEYSALLE Axel Radiothérapeute CAGNES SUR MER;;NOM;100.0;Leysalle;Axel;axelleysalle@hotmail.fr;V4TZ00000UY6DG3;10100179992;True;1
+SPÉCIALISTE LEYSALLE Axel Radiothérapeute CAGNES SUR MER;;NOM;100.0;Leysalle;Axel;non collecte;V4TZ04ASG5FVHPP;;True;2
+SPÉCIALISTE PIETRA Jean-Claude Radiothérapeute TOULON;;NOM;100.0;Jean;Claude;non collecte;V4TZ000018ZGXJG;10102566782;True;1
+SPÉCIALISTE PIETRA Jean-Claude Radiothérapeute TOULON;;NOM;100.0;Toulon;Jean;non collecte;V4TZ00000UY7GL4;10002161601;True;2
+SPÉCIALISTE PIETRA Jean-Claude Radiothérapeute TOULON;;NOM;88.0;Un;Jean-Claude;non collecte;V4TZ000018ZFVRB;816902456;True;3
+SPÉCIALISTE REYNAUD Thomas Radiothérapeute SAINT-ÉTIENNE;;NOM;100.0;Thomas;Étienne;non collecte;V4TZ00000UY6A19;10002720075;True;1
+SPÉCIALISTE REYNAUD Thomas Radiothérapeute SAINT-ÉTIENNE;;NOM;100.0;Thomas;Etienne;non collecte;V4TZ00001AIMZ8O;10101049053;True;2
+SPÉCIALISTE REYNAUD Thomas Radiothérapeute SAINT-ÉTIENNE;;NOM;100.0;Thomas;Étienne;non collecte;V4TZ00001AYNTHE;10101387685;True;3
+SPÉCIALISTE TERLIZZI Mario Radiothérapeute PARIS;;NOM;100.0;Terlizzi;Mario;mario.terlizzi@gustaveroussy.fr;V4TZ00000UY9I1J;10101313558;True;1
+SPÉCIALISTE BOHLI Mariem Radiothérapeute NICE;;NOM;60.0;Bouhlel;Mariem;maryem.bouhlel@gmail.com;V4TZ04ASG7R0B4L;10110173076;False;1
+SPÉCIALISTE ALBERT Thomas Urologue TOULON;;NOM;100.0;Albert;Thomas;non collecte;V4TZ00001AYD525;10101597713;True;1
+SPÉCIALISTE ALBERT Thomas Urologue TOULON;;NOM;100.0;Albert;Thomas;thomas.albert@ch-toulon.fr;V4TZ00000VK0M24;10100186617;True;2
+SPÉCIALISTE ALBERT Thomas Urologue TOULON;;NOM;100.0;Albert;Thomas;non collecte;V4TZ000014WBXH9;10008043670;True;3
+https://d.docs.live.net/8e9ea45e9921cdc4/OncoUrovar 2024/UroPACA24;;NOM;43.8;Urhe de Ezcurra;Céline;non collecte;V4TZ00000UY903U;10000472109;False;1
+UroPACA24;;NOM;47.6;Urosevic;Zoran;non collecte;V4TZ00000VK0Q9I;10004009899;False;1
+Type présence NOM Prénom Spécialité Ville ou Société;;NOM;58.8;Ville;Noemie;non collecte;V4TZ04ASG5D3FVH;10109079110;False;1
+SPÉCIALISTE ALENDA Olivier Urologue TOULON;;NOM;100.0;Alenda;Olivier;o.alenda@urovar.fr;V4TZ00000UY7GOH;10100197267;True;1
+SPÉCIALISTE ALTOBELLI Alex Urologue LA SEYNE SUR MER;;NOM;61.5;Luce;Alex;non collecte;V4TZ0000184AWHB;;False;1
+SPÉCIALISTE ANNINO Filippo Urologue AREZZO, Italie;;NOM;70.0;Fabro;Filippo;non collecte;V4TZ000014WE225;10107505116;False;1
+SPÉCIALISTE AUDENET François Urologue PARIS;;NOM;100.0;Paris;François;non collecte;V4TZ04ASG4WLUU1;;True;1
+SPÉCIALISTE AUDENET François Urologue PARIS;;NOM;100.0;Audenet;François;francois.audenet@aphp.fr;V4TZ00000VJZGGH;10100521292;True;2
+SPÉCIALISTE AUDENET François Urologue PARIS;;NOM;84.8;Paris;Jean-François;non collecte;V4TZ00000VK09JP;10002167053;True;3
+SPÉCIALISTE BAH-CLOZEL Ibrahim Urologue GRANGES;;NOM;100.0;Bah-Clozel;Ibrahim;ibahclo@yahoo.fr;V4TZ00000VJZJU9;10003881553;True;1
+SPÉCIALISTE BAH-CLOZEL Ibrahim Urologue GRANGES;;NOM;100.0;Bah;Ibrahim;non collecte;V4TZ00000UY7HO8;10000900232;True;2
+SPÉCIALISTE BASTIDE Cyrille Urologue MARSEILLE;;NOM;100.0;Bastide;Cyrille;cyrille.bastide@ap-hm.fr;V4TZ00000VJZ9B3;10003429296;True;1
+SPÉCIALISTE BÉLICAR Marc Urologue AJACCIO;;NOM;100.0;Belicar;Marc;marcbelicar@orange.fr;V4TZ00000VJZ793;10001834802;True;1
+SPÉCIALISTE BENADIBA Steeve Urologue TOULON;;NOM;100.0;Bénadiba;Steeve;s.benadiba@urovar.fr;V4TZ00000UY9HPL;10100558997;True;1
+SPÉCIALISTE BENEDETTA Bianchi Urologue AREZZO, Italie;;NOM;70.0;Bianchi;Lucio;non collecte;V4TZ00000UY6AA5;10101166519;False;1
+SPÉCIALISTE BENSALAH Karim Urologue RENNES;;NOM;77.8;Bensalah;Charles-Karim;karim.bensalah@chu-rennes.fr;V4TZ00000UY6JXI;10002678794;False;1
+SPÉCIALISTE BERCHICHE William Urologue MARSEILLE;;NOM;100.0;Berchiche;William;non collecte;V4TZ00000VCHCG8;10101471075;True;1
+SPÉCIALISTE BERNHARD Jean-Christophe Urologue BORDEAUX;;NOM;100.0;Jean;Christophe;non collecte;V4TZ0000184BHDF;;True;1
+SPÉCIALISTE BERNHARD Jean-Christophe Urologue BORDEAUX;;NOM;100.0;Christophe;Jean;non collecte;V4TZ00000UY5J5K;10002860343;True;2
+SPÉCIALISTE BERNHARD Jean-Christophe Urologue BORDEAUX;;NOM;100.0;Bernhard;Jean-Christophe;jean-christophe.bernhard@chu-bordeaux.fr;V4TZ00000VK0CT7;10100163988;True;3
+SPÉCIALISTE BERTRAND Serge Urologue MARSEILLE;;NOM;100.0;Bertrand;Serge;urologie.bertrand@free.fr;V4TZ00000VJZ1W7;10004426481;True;1
+SPÉCIALISTE BERTRAND Serge Urologue MARSEILLE;;NOM;100.0;Bertrand;Serge;non collecte;V4TZ000018ZHBH6;10102385076;True;2
+SPÉCIALISTE BERTRAND Serge Urologue MARSEILLE;;NOM;80.0;Bertrand;Mai;non collecte;V4TZ04ASGDOISP7;10111712328;True;3
+SPÉCIALISTE BITKER Marc Urologue PARIS;;NOM;100.0;Pâris;Marc;non collecte;V4TZ00000UY9233;10002278769;True;1
+SPÉCIALISTE BLEZIEN Oskar Urologue NICE;;NOM;100.0;Blezien;Oskar;non collecte;V4TZ00001HWVED4;10109183169;True;1
+SPÉCIALISTE BOISSIER Romain Urologue MARSEILLE;;NOM;100.0;Boissier;Romain;romain.boissier@ap-hm.fr;V4TZ00000VK0PXB;10100468197;True;1
+SPÉCIALISTE BRANCHEREAU Julien Urologue NANTES;;NOM;100.0;Branchereau;Julien;julien.branchereau@chu-nantes.fr;V4TZ00000VK02IT;10100175594;True;1
+SPÉCIALISTE CARCENAC Aurélien Urologue MARSEILLE;;NOM;76.2;Caux;Aurélien;non collecte;V4TZ000011GJVP3;;False;1
+SPÉCIALISTE CASTAGNOLA Christian Urologue MOUGINS;;NOM;100.0;Castagnola;Christian;non collecte;V4TZ00000UY7GMP;10003876660;True;1
+SPÉCIALISTE CHAMPY Cécile Urologue PARIS;;NOM;100.0;Paris;Cecile;non collecte;V4TZ04ASG6IMTP6;10007237463;True;1
+SPÉCIALISTE CHAMPY Cécile Urologue PARIS;;NOM;100.0;Paris;Cecile;non collecte;V4TZ00001AINIVP;10101856820;True;2
+SPÉCIALISTE CHAMPY Cécile Urologue PARIS;;NOM;100.0;Champy;Cecile;cecile.champy@aphp.fr;V4TZ00000VK0RHS;10101091188;True;3
+SPÉCIALISTE COLOBY Patrick Urologue PARIS;;NOM;100.0;Coloby;Patrick;non collecte;V4TZ00000UY76OK;10001319457;True;1
+SPÉCIALISTE COLOBY Patrick Urologue PARIS;;NOM;82.4;Ge;Patrick;non collecte;V4TZ00000UY576Z;10002591476;True;2
+SPÉCIALISTE COLOBY Patrick Urologue PARIS;;NOM;82.4;Vu;Patrick;non collecte;V4TZ00000UY8VU1;10004008628;True;3
+SPÉCIALISTE COMBES François Urologue TOULON;;NOM;100.0;Combes;François;f.combes@urovar.fr;V4TZ00000UY4XV8;10003433132;True;1
+SPÉCIALISTE COMBES François Urologue TOULON;;NOM;85.7;Combes;Jean-François;non collecte;V4TZ00000UY6PYE;10000740273;True;2
+SPÉCIALISTE COMBES François Urologue TOULON;;NOM;85.7;Combes;Marc-François;non collecte;V4TZ00000UY6DR4;10004069380;True;3
+SPÉCIALISTE CROUZET Sébastien Urologue LYON;;NOM;100.0;Crouzet;Sébastien;sebastien.crouzet@chu-lyon.fr;V4TZ00000UY7M9G;10100083822;True;1
+SPÉCIALISTE CROUZET Sébastien Urologue LYON;;NOM;85.7;Ly;Sébastien;non collecte;V4TZ000015KTV2F;10101873999;True;2
+SPÉCIALISTE CROUZET Sébastien Urologue LYON;;NOM;81.8;Ray;Sebastien;non collecte;V4TZ00001849ONR;;True;3
+SPÉCIALISTE DAHMANI Laurent Urologue SIX-FOURS-LES-PLAGES;;NOM;100.0;Dahmani;Laurent;laurent.dahmani2@gmail.com;V4TZ00000XBG9VF;10003917076;True;1
+SPÉCIALISTE DAHMANI Laurent Urologue SIX-FOURS-LES-PLAGES;;NOM;100.0;Six;Laurent;non collecte;V4TZ000018ZHT88;296923832;True;2
+SPÉCIALISTE DAHMANI Laurent Urologue SIX-FOURS-LES-PLAGES;;NOM;82.4;Le;Laurent;non collecte;V4TZ00000UY6505;10100094738;True;3
+SPÉCIALISTE DE LA TAILLE Alexandre Urologue CRÉTEIL;;NOM;100.0;De la Taille;Alexandre;alexandredelataille@gmail.com;V4TZ00000UY9MRG;10001500866;True;1
+SPÉCIALISTE DE LA TAILLE Alexandre Urologue CRÉTEIL;;NOM;85.7;De Job;Alexandre;non collecte;V4TZ00001F8SCEJ;10107685686;True;2
+SPÉCIALISTE DE LA TAILLE Alexandre Urologue CRÉTEIL;;NOM;82.8;De Suza;Alexandre;non collecte;V4TZ00000VJZY6C;449503739;True;3
+SPÉCIALISTE DE PALMA Antonio Urologue OLLIOULES;;NOM;83.3;De Sia;Antonio;non collecte;V4TZ00001849VQQ;;True;1
+SPÉCIALISTE DE PALMA Antonio Urologue OLLIOULES;;NOM;83.3;De Sia;Antonio;non collecte;V4TZ000019DCB20;946901956;True;2
+SPÉCIALISTE DEAL Michaël Urologue CANNES / MOUGINS;;NOM;100.0;Deal;Michaël;mdeal.uro@gmail.com;V4TZ00000UY5JMI;10100674026;True;1
+SPÉCIALISTE DEL SANTO Kévin Urologue MARSEILLE;;NOM;100.0;Del Santo;Kévin;kevin.delsanto@gmail.com;V4TZ00000VJZGON;10100850063;True;1
+SPÉCIALISTE DELEDALLE François-Xavier Urologue TOULON;;NOM;100.0;François;Xavier;non collecte;V4TZ00000VMXGR2;10100123883;True;1
+SPÉCIALISTE DELEDALLE François-Xavier Urologue TOULON;;NOM;100.0;François;Xavier;non collecte;V4TZ00000UY8898;10003837381;True;2
+SPÉCIALISTE DELEDALLE François-Xavier Urologue TOULON;;NOM;100.0;Deledalle;Francois-Xavier;francois-xavier.deledalle@intradef.gouv.fr;V4TZ0000166Y9YQ;10101727815;True;3
+SPÉCIALISTE DEMOUX Raphaël Urologue SALON DE PROVENCE;;NOM;100.0;Demoux;Raphael;raphael.demoux@wanadoo.fr;V4TZ00000UY9QGU;10003415683;True;1
+SPÉCIALISTE DEMOUX Raphaël Urologue SALON DE PROVENCE;;NOM;83.3;De Paz;Raphael;non collecte;V4TZ00001EMM6MJ;10010350790;True;2
+SPÉCIALISTE DEMOUX Raphaël Urologue SALON DE PROVENCE;;NOM;83.3;de Paz;Raphael;non collecte;V4TZ00000UY5F0G;10100028892;True;3
+SPÉCIALISTE DESCOTES Jean-Luc Urologue GRENOBLE;;NOM;100.0;Descotes;Jean-Luc;jldescotes@chu-grenoble.fr;V4TZ00000UY5EFX;10003870135;True;1
+SPÉCIALISTE DESCOTES Jean-Luc Urologue GRENOBLE;;NOM;84.2;Vu;Jean Luc;non collecte;V4TZ00001EMU78T;10107824657;True;2
+SPÉCIALISTE DESCOTES Jean-Luc Urologue GRENOBLE;;NOM;84.2;Sy;Jean-Luc;non collecte;V4TZ000018ZG8Q9;10105547755;True;3
+SPÉCIALISTE DEVEVEY Jean-Marc Urologue OLLIOULES;;NOM;100.0;Devevey;Jean-Marc;jean-marc.devevey@avec.fr;V4TZ00000VJZG9Q;10002177516;True;1
+SPÉCIALISTE DEVEVEY Jean-Marc Urologue OLLIOULES;;NOM;100.0;Jean;Marc;marc-h.jean@neuf.fr;V4TZ00000UY5IHH;10003219366;True;2
+SPÉCIALISTE DEVEVEY Jean-Marc Urologue OLLIOULES;;NOM;85.7;Li;Jean-Marc;non collecte;V4TZ04ASGCS6C4I;10101940756;True;3
+SPÉCIALISTE DUMOTIER Jean Urologue TOULON;;NOM;100.0;Toulon;Jean;non collecte;V4TZ00000UY7GL4;10002161601;True;1
+SPÉCIALISTE DUMOTIER Jean Urologue TOULON;;NOM;100.0;Dumotier;Jean;non collecte;V4TZ00000UY79NR;10003419032;True;2
+SPÉCIALISTE DUMOTIER Jean Urologue TOULON;;NOM;83.9;Dumotier;Jean Marc;non collecte;V4TZ00000UY9R02;10001123446;True;3
+SPÉCIALISTE DURAND Matthieu Urologue NICE;;NOM;100.0;Durand;Matthieu;non collecte;V4TZ00001G56VPQ;10108227116;True;1
+SPÉCIALISTE DURAND Matthieu Urologue NICE;;NOM;100.0;Durand;Matthieu;durand.m@chu-nice.fr;V4TZ00000VK0U5G;10100334266;True;2
+SPÉCIALISTE DURAND Matthieu Urologue NICE;;NOM;100.0;Durand;Matthieu;non collecte;V4TZ00000VMX8X6;10004100326;True;3
+SPÉCIALISTE DURAND Xavier Urologue PARIS;;NOM;100.0;Durand;Xavier;xdurand@ghpsj.fr;V4TZ00000UY6AJK;10004977145;True;1
+SPÉCIALISTE DURAND Xavier Urologue PARIS;;NOM;100.0;Paris;Xavier;non collecte;V4TZ00001AINTKM;10005610737;True;2
+SPÉCIALISTE DURAND Xavier Urologue PARIS;;NOM;100.0;Durand;Xavier;non collecte;V4TZ000017K5QMX;10001194033;True;3
+SPÉCIALISTE DUSAUD Marie Urologue SAINT-MANDÉ;;NOM;100.0;Dusaud;Marie;marie.dusaud@intradef.gouv.fr;V4TZ00000VK16SN;10005236475;True;1
+SPÉCIALISTE DUSAUD Marie Urologue SAINT-MANDÉ;;NOM;88.0;Saint Pe;Marie;non collecte;V4TZ000019D9ZFI;10105936974;True;2
+SPÉCIALISTE DUSAUD Marie Urologue SAINT-MANDÉ;;NOM;81.5;Saint-Omer;Marie;non collecte;V4TZ00001848EJ1;;True;3
+SPÉCIALISTE FAÏS Pierre-Olivier Urologue TOULON;;NOM;100.0;Faïs;Pierre-Olivier;pierre-olivier.fais@ch-toulon.fr;V4TZ00000VK0TAN;10100186252;True;1
+SPÉCIALISTE FAÏS Pierre-Olivier Urologue TOULON;;NOM;100.0;Olivier;Pierre;non collecte;V4TZ00000UY55WT;10003394003;True;2
+SPÉCIALISTE FAÏS Pierre-Olivier Urologue TOULON;;NOM;100.0;Pierre;Olivier;non collecte;V4TZ0000184BVGG;;True;3
+https://d.docs.live.net/8e9ea45e9921cdc4/OncoUrovar 2024/UroPACA24;;NOM;43.8;Urhe de Ezcurra;Céline;non collecte;V4TZ00000UY903U;10000472109;False;1
+UroPACA24;;NOM;47.6;Urosevic;Zoran;non collecte;V4TZ00000VK0Q9I;10004009899;False;1
+Type présence NOM Prénom Spécialité Ville ou Société;;NOM;58.8;Ville;Noemie;non collecte;V4TZ04ASG5D3FVH;10109079110;False;1
+SPÉCIALISTE FAIX Antoine Urologue MONTPELLIER;;NOM;100.0;Faix;Antoine;non collecte;V4TZ00000VK0TL6;10003258828;True;1
+SPÉCIALISTE FOURNIER Robert Urologue TOULON;;NOM;100.0;Fournier;Robert;rfbob@hotmail.com;V4TZ00000UY9DUZ;10004986724;True;1
+SPÉCIALISTE FOURNIER Robert Urologue TOULON;;NOM;100.0;Fournier;Robert;non collecte;V4TZ00001DFNVY9;250002078;True;2
+SPÉCIALISTE FOURNIER Robert Urologue TOULON;;NOM;100.0;Fournier;Robert;non collecte;V4TZ000011GJ2CL;10003334538;True;3
+SPÉCIALISTE FOURNIOL Cyril Urologue PARIS;;NOM;100.0;Fourniol;Cyril;cyril.fourniol@aphp.fr;V4TZ00000VJZR20;10101188315;True;1
+SPÉCIALISTE GABOARDI Franco Urologue MILAN, Italie;;NOM;71.4;Milan;Léa;non collecte;V4TZ04ASG5VIYM8;;False;1
+SPÉCIALISTE HENRY Nicolas Urologue MONTPELLIER;;NOM;100.0;Henry;Nicolas;non collecte;V4TZ000012OCZQ2;10101995024;True;1
+SPÉCIALISTE HENRY Nicolas Urologue MONTPELLIER;;NOM;100.0;Henry;Nicolas;non collecte;V4TZ00001EMTDFW;10105812191;True;2
+SPÉCIALISTE HENRY Nicolas Urologue MONTPELLIER;;NOM;100.0;Henry;Nicolas;non collecte;V4TZ00000VJZNHU;10100187276;True;3
+SPÉCIALISTE HOEPFFNER Jean-Luc Urologue BORDEAUX;;NOM;100.0;Hoepffner;Jean-Luc;dr.jhoepffner@gmail.com;V4TZ00000UY8EJ0;10003722823;True;1
+SPÉCIALISTE HOEPFFNER Jean-Luc Urologue BORDEAUX;;NOM;84.2;Sy;Jean-Luc;non collecte;V4TZ000018ZG8Q9;10105547755;True;2
+SPÉCIALISTE HOEPFFNER Jean-Luc Urologue BORDEAUX;;NOM;84.2;Vu;Jean Luc;non collecte;V4TZ00001EMU78T;10107824657;True;3
+SPÉCIALISTE HOULGATTE Alain Urologue TOULON;;NOM;100.0;Houlgatte;Alain;non collecte;V4TZ000015VKUE6;10004981832;True;1
+SPÉCIALISTE JEGLINSCHI Stefan Urologue NICE;;NOM;100.0;Jeglinschi;Stéfan;non collecte;V4TZ00000UY8QIR;10101360179;True;1
+SPÉCIALISTE KLIFA David Urologue NICE;;NOM;100.0;Klifa;David;non collecte;V4TZ00000VK0O56;10001606457;True;1
+SPÉCIALISTE LAGHA Kamel Urologue NICE;;NOM;100.0;Lagha;Kamel;docteur.klagha@hotmail.fr;V4TZ00000XBG9WI;10003872164;True;1
+SPÉCIALISTE LAROCHE Julien Urologue TOULON;;NOM;100.0;Laroche;Julien;julien_laroche2@hotmail.fr;V4TZ00000UY6J5P;10005210520;True;1
+SPÉCIALISTE LEGEAIS Didier Urologue GRENOBLE;;NOM;100.0;Legeais;Didier;d.legeais@me.com;V4TZ00000VJZCOO;10002258746;True;1
+SPÉCIALISTE LEGON Christophe Urologue LA SEYNE SUR MER;;NOM;100.0;Legon;Christophe;christolegon@hotmail.fr;V4TZ00000UY9O9N;10003013074;True;1
+SPÉCIALISTE LEGON Christophe Urologue LA SEYNE SUR MER;;NOM;100.0;Mer;Christophe;non collecte;V4TZ00001848OOF;;True;2
+SPÉCIALISTE LEGON Christophe Urologue LA SEYNE SUR MER;;NOM;83.9;La Rosa;Christophe;non collecte;V4TZ000011GJASA;10000125269;True;3
+SPÉCIALISTE LEON Priscilla Urologue ROYAN;;NOM;100.0;Leon;Priscilla;docteurleon.pasteur@gmail.com;V4TZ00000UY9JQQ;10100807261;True;1
+SPÉCIALISTE LO VERDE Kévin Urologue LA SEYNE SUR MER;;NOM;100.0;Lo Verde;Kévin;dr.loverde.urologue@gmail.com;V4TZ00000VK04Y4;10101734621;True;1
+SPÉCIALISTE LOPEZ Laurent Urologue BORDEAUX;;NOM;100.0;Lopez;Laurent;non collecte;V4TZ00000VJZVRA;10004077334;True;1
+SPÉCIALISTE MAGGIORELLI Sofia Urologue AREZZO, Italie;;NOM;66.7;Arif;Sofia;non collecte;V4TZ0000184A9D5;;False;1
+SPÉCIALISTE MALATERRE Josselin Urologue MARSEILLE;;NOM;100.0;Malaterre;Josselin;j.malaterre@gmail.com;V4TZ00000VJZIQL;10101424553;True;1
+SPÉCIALISTE MARSAUD Alexandre Urologue NICE;;NOM;100.0;Marsaud;Alexandre;alexandremarsaud@gmail.com;V4TZ00000VK117G;10100536712;True;1
+SPÉCIALISTE MARSAUD Alexandre Urologue NICE;;NOM;81.8;Sar;Alexandre;non collecte;V4TZ00001IC6P79;10101597408;True;2
+SPÉCIALISTE MARSAUD Alexandre Urologue NICE;;NOM;81.8;Mai;Alexandre;non collecte;V4TZ000018ZF58C;10105420839;True;3
+SPÉCIALISTE MARTIN Maël Urologue HYÈRES LES PALMIERS;;NOM;75.0;Martin;Lea;non collecte;V4TZ00001EMUCZS;10103289335;False;1
+SPÉCIALISTE MATHIEU Romain Urologue Rennes;;NOM;100.0;Mathieu;Romain;romain.mathieu@chu-rennes.fr;V4TZ00000VK0Y4T;10100392181;True;1
+SPÉCIALISTE MÉJEAN Arnaud Urologue PARIS;;NOM;100.0;Méjean;Arnaud;non collecte;V4TZ00000VJZQW2;10000528868;True;1
+SPÉCIALISTE MENDEL Lionel Urologue CAGNES SUR MER;;NOM;100.0;Mendel;Lionel;mendel.l@chu-nice.fr;V4TZ00000VJZUN0;10101361409;True;1
+SPÉCIALISTE MENTINE Nicolas Urologue TOULON;;NOM;100.0;Mentine;Nicolas;mentinenicolas@yahoo.fr;V4TZ00000UY4YQ4;10100284016;True;1
+SPÉCIALISTE MEZOURI Adel Urologue MOSTAGANEM, Algérie;;NOM;66.7;Mezouri;Fatima;non collecte;V4TZ0000184DXXQ;;False;1
+SPÉCIALISTE MOLIMARD Benoît Urologue TOULON;;NOM;100.0;Molimard;Benoit;benoit1.molimard@intradef.gouv.fr;V4TZ00000VK16SJ;10005227011;True;1
+SPÉCIALISTE MOUSSABOU BADZOUNDILA Abdel Emelin Urologue ETAMPES;;NOM;100.0;Moussabou;Abdel;non collecte;V4TZ04ASG5ZO2AF;;True;1
+SPÉCIALISTE MUNIER Pierre Urologue TOULON;;NOM;100.0;Munier;Pierre;p.munier@urovar.fr;V4TZ00000UY8FPA;10101216710;True;1
+SPÉCIALISTE MUNIER Pierre Urologue TOULON;;NOM;100.0;Toulon;Pierre;non collecte;V4TZ00000UY906D;10004356308;True;2
+SPÉCIALISTE NEUZILLET Yann Urologue PARIS;;NOM;100.0;Paris;Yann;non collecte;V4TZ00001847739;;True;1
+SPÉCIALISTE NEUZILLET Yann Urologue PARIS;;NOM;100.0;Paris;Yann;non collecte;V4TZ000018EXEYX;10102826038;True;2
+SPÉCIALISTE NEUZILLET Yann Urologue PARIS;;NOM;100.0;Neuzillet;Yann;y.neuzillet@hopital-foch.com;V4TZ00000VJZF1T;10004404173;True;3
+SPÉCIALISTE OBADIA Frédéric Urologue NICE;;NOM;100.0;Obadia;Frédéric;non collecte;V4TZ00000VK0G4X;10100181717;True;1
+SPÉCIALISTE OBADIA Frédéric Urologue NICE;;NOM;80.0;Rey;Frédéric;non collecte;V4TZ00000UY5SUA;10002869104;True;2
+SPÉCIALISTE OBADIA Frédéric Urologue NICE;;NOM;80.0;Mas;Frederic;non collecte;V4TZ00000VK0FNV;10002329869;True;3
+SPÉCIALISTE ODERDA Marco Urologue TURIN, Italie;;NOM;62.5;Sotis;Marco;non collecte;V4TZ00001AYNQRJ;;False;1
+SPÉCIALISTE PEBEYRE Bruno Urologue CANNES;;NOM;100.0;Pebeyre;Bruno;bpebeyre@ch-cannes.fr;V4TZ00000VK0P9J;10003418802;True;1
+SPÉCIALISTE PICCIRILLI Angela Urologue FRÉJUS;;NOM;100.0;Piccirilli;Angela;angelapiccirilli.ap@gmail.com;V4TZ00001IEUBO5;10108795344;True;1
+SPÉCIALISTE PIGNOT Géraldine Urologue MARSEILLE;;NOM;100.0;Pignot;Géraldine;pignotg@ipc.unicancer.fr;V4TZ00000VJZPAX;10100112340;True;1
+SPÉCIALISTE PIGNOT Géraldine Urologue MARSEILLE;;NOM;81.8;Mas;Géraldine;non collecte;V4TZ0000184EY9X;;True;2
+SPÉCIALISTE PIGNOT Géraldine Urologue MARSEILLE;;NOM;81.8;Mas;Geraldine;non collecte;V4TZ000018ZG19O;10106062648;True;3
+SPÉCIALISTE PRADER Romain Urologue SAINT-LAURENT-DU-VAR;;NOM;100.0;Laurent;Romain;non collecte;V4TZ000015V9GBT;10101794997;True;1
+SPÉCIALISTE PRADER Romain Urologue SAINT-LAURENT-DU-VAR;;NOM;100.0;Saint Laurent;Romain;non collecte;V4TZ000019DL910;10101931029;True;2
+SPÉCIALISTE PRADER Romain Urologue SAINT-LAURENT-DU-VAR;;NOM;100.0;Prader;Romain;non collecte;V4TZ00000VJZ6NV;10100809283;True;3
+SPÉCIALISTE PRADÈRE Benjamin Urologue TOULOUSE;;NOM;100.0;Pradère;Benjamin;benjaminpradere@gmail.com;V4TZ00000UY5E89;10101135266;True;1
+SPÉCIALISTE PRADÈRE Benjamin Urologue TOULOUSE;;NOM;80.0;Noe;Benjamin;non collecte;V4TZ000018ZGUDY;10102462438;True;2
+SPÉCIALISTE RICHTER Konstantin Urologue MARSEILLE;;NOM;100.0;Richter;Konstantin;konstantin.richter@gmx.de;V4TZ00001H8QEQ2;10108775809;True;1
+https://d.docs.live.net/8e9ea45e9921cdc4/OncoUrovar 2024/UroPACA24;;NOM;43.8;Urhe de Ezcurra;Céline;non collecte;V4TZ00000UY903U;10000472109;False;1
+UroPACA24;;NOM;47.6;Urosevic;Zoran;non collecte;V4TZ00000VK0Q9I;10004009899;False;1
+Type présence NOM Prénom Spécialité Ville ou Société;;NOM;58.8;Ville;Noemie;non collecte;V4TZ04ASG5D3FVH;10109079110;False;1
+SPÉCIALISTE RION-LORDET Claire Urologue MARSEILLE;;NOM;80.0;Lo;Claire;non collecte;V4TZ000018F2HLS;10102241857;True;1
+SPÉCIALISTE RIVIÈRE Philippe Urologue TOULON;;NOM;100.0;Rivière;Philippe;non collecte;V4TZ00000UY5B7L;10003250197;True;1
+SPÉCIALISTE RIVIÈRE Philippe Urologue TOULON;;NOM;100.0;Rivière;Philippe;non collecte;V4TZ00000VMXEH6;10001506269;True;2
+SPÉCIALISTE RIVIÈRE Philippe Urologue TOULON;;NOM;100.0;Rivière;Philippe;non collecte;V4TZ00000UY6V0K;979841244;True;3
+SPÉCIALISTE ROUSTAN François-René Urologue TOULON;;NOM;100.0;Roustan;François-René;fr.roustan@urovar.fr;V4TZ00000VK0RIR;10101961323;True;1
+SPÉCIALISTE ROUSTAN François-René Urologue TOULON;;NOM;84.2;Ly;Francois;non collecte;V4TZ000018ZF43H;10103606728;True;2
+SPÉCIALISTE ROUSTAN François-René Urologue TOULON;;NOM;84.2;Ho;Francois;non collecte;V4TZ00001EHVVDH;10101174257;True;3
+SPÉCIALISTE SALOMON Laurent Urologue MONT DE MARSAN;;NOM;80.0;De Maio;Laurent;non collecte;V4TZ04ASG5YCXPG;10007670440;True;1
+SPÉCIALISTE SANDID Marwan Urologue AJACCIO;;NOM;100.0;Sandid;Marwan;marwan.elsandid@ch-ajaccio.fr;V4TZ00000VJZMRD;10003450029;True;1
+SPÉCIALISTE SAVOIE Pierre-Henri Urologue TOULON;;NOM;100.0;Savoie;Pierre-Henri;pierre-henri.savoie@intradef.gouv.fr;V4TZ00000VK1485;10004989272;True;1
+SPÉCIALISTE SAVOIE Pierre-Henri Urologue TOULON;;NOM;100.0;Henri;Pierre;non collecte;V4TZ00000UY90NR;10002865003;True;2
+SPÉCIALISTE SAVOIE Pierre-Henri Urologue TOULON;;NOM;100.0;Pierre;Henri;non collecte;V4TZ00001EMU029;10107164369;True;3
+SPÉCIALISTE SOULIÉ Michel Urologue TOULOUSE;;NOM;100.0;Soulie;Michel;non collecte;V4TZ000011GJ0JQ;;True;1
+SPÉCIALISTE SOULIÉ Michel Urologue TOULOUSE;;NOM;100.0;Soulie;Michel;non collecte;V4TZ000019D9H1P;386926455;True;2
+SPÉCIALISTE SOULIÉ Michel Urologue TOULOUSE;;NOM;100.0;Soulie;Michel;non collecte;V4TZ00001846XXD;;True;3
+SPÉCIALISTE TABOURIN Thomas Urologue NICE;;NOM;100.0;Tabourin;Thomas;thomas.tabourin@aphp.fr;V4TZ00000UY778R;10101866712;True;1
+SPÉCIALISTE TIMSIT Marc-Olivier Urologue PARIS;;NOM;100.0;Timsit;Marc;non collecte;V4TZ00000UY8B3T;10000261932;True;1
+SPÉCIALISTE TIMSIT Marc-Olivier Urologue PARIS;;NOM;100.0;Olivier;Marc;non collecte;V4TZ0000184EP46;;True;2
+SPÉCIALISTE TIMSIT Marc-Olivier Urologue PARIS;;NOM;100.0;Olivier;Marc;non collecte;V4TZ000019DDNMX;756902342;True;3
+SPÉCIALISTE TRAN Stéphanie Urologue TOULON;;NOM;100.0;Tran;Stéphanie;non collecte;V4TZ00000VMXC2E;10000012061;True;1
+SPÉCIALISTE TRAN Stéphanie Urologue TOULON;;NOM;100.0;Toulon;Stephanie;non collecte;V4TZ000018ZFKK0;756256871;True;2
+SPÉCIALISTE TRAN Stéphanie Urologue TOULON;;NOM;100.0;Tran;Stéphanie;stephanie.tran@ch-toulon.fr;V4TZ00000UY9MB9;10100825925;True;3
+SPÉCIALISTE USAI Paolo Urologue MONTÉLIMAR;;NOM;100.0;Usai;Paolo;paolo.usai@gh-portesdeprovence.fr;V4TZ00001842FQK;10102300794;True;1
+SPÉCIALISTE USAI Paolo Urologue MONTÉLIMAR;;NOM;100.0;Usai;Paolo;non collecte;V4TZ00001GC90F3;10107069717;True;2
+SPÉCIALISTE VAESSEN Christophe Urologue PARIS;;NOM;100.0;Paris;Christophe;non collecte;V4TZ0000184F1ZE;;True;1
+SPÉCIALISTE VAESSEN Christophe Urologue PARIS;;NOM;100.0;Paris;Christophe;non collecte;V4TZ000019DESWH;726097223;True;2
+SPÉCIALISTE VAESSEN Christophe Urologue PARIS;;NOM;100.0;Vaessen;Christophe;christophe.vaessen@aphp.fr;V4TZ00000VJZ77N;10001598993;True;3
+SPÉCIALISTE VALLIER Cédric Urologue SAINT-RAPHAËL;;NOM;100.0;Vallier;Cédric;cedric_vallier@hotmail.com;V4TZ00000VJZ8I8;10100283174;True;1
+SPÉCIALISTE VALLIER Cédric Urologue SAINT-RAPHAËL;;NOM;80.0;Saint-Leger;Cedric;non collecte;V4TZ00000UY69TO;10002312014;True;2
+SPÉCIALISTE VANACORE Davide Urologue FRÉJUS;;NOM;100.0;Vanacore;Davide;davide.vanacore1988@hotmail.com;V4TZ00001DSV0GW;10106444952;True;1
+SPÉCIALISTE VANALDERWERELT Victor Urologue PARIS;;NOM;100.0;Vanalderwerelt;Victor;v.vanalderwerelt@hopital-foch.com;V4TZ00000VJZQGX;10101461324;True;1
+SPÉCIALISTE DEMATTEIS Alessandro Urologue TURIN, Italie;;NOM;74.1;Nieddu;Alessandro;non collecte;V4TZ000015VAQP6;10101994589;False;1
+SPÉCIALISTE DUTTO Daniele Urologue TURIN, Italie;;NOM;77.8;Rey;Daniele;non collecte;V4TZ000019DCFMD;836730796;False;1
+SPÉCIALISTE MOUSSA Illan Urologue BRUXELLES;;NOM;80.0;Sy;Moussa;non collecte;V4TZ000018ZFJ6O;946749991;True;1
+SPÉCIALISTE SYLLA Mahamadou Urologue AULNAY-SOUS-BOIS;;NOM;62.5;Sylla;M'Mah;non collecte;V4TZ000019DF7EK;10107172560;False;1
+MG Formation SALEM Adrien Cardiologue MARSEILLE;;NOM;100.0;Salem;Adrien;non collecte;V4TZ00000UY7US7;10100070563;True;1
+MG Formation ASSI Assi Infectiologue OLLIOULES;;NOM;100.0;Assi;Assi;non collecte;V4TZ00000UY8M3H;10100125912;True;1
+MG Formation AHTOY Graziella Médecin généraliste CARNOULES;;NOM;100.0;AHTOY;GRAZIELLA;non collecte;V4TZ00000Y1CT3A;;True;1
+MG Formation AHTOY Graziella Médecin généraliste CARNOULES;;NOM;100.0;Ahtoy;Graziella;non collecte;V4TZ00000YEFIPR;10101189735;True;2
+MG Formation ANDRAOS Suzanne Médecin généraliste DRAGUIGNAN;;NOM;77.8;Mas;Suzanne;non collecte;V4TZ00000VJZAFD;756354502;False;1
+MG Formation ANDREO Victoria Médecin généraliste GARÉOULT;;NOM;100.0;Andreo;Victoria;non collecte;V4TZ00000VK0VOH;10101503323;True;1
+MG Formation BAILLET Roland Médecin généraliste TOULON;;NOM;100.0;Baillet;Roland;non collecte;V4TZ00000UY5SAX;10003392775;True;1
+MG Formation BAZINE Hakim Médecin généraliste MIMET;;NOM;100.0;Bazine;Hakim;non collecte;V4TZ00000UY6YUU;10005181911;True;1
+MG Formation CAMPISTRON Marcel Médecin généraliste TOULON;;NOM;69.0;Campistron;Mathilde;non collecte;V4TZ00000UY7DMX;10100443273;False;1
+MG Formation CANONNE Isabelle Médecin généraliste BORMES-LES-MIMOSAS;;NOM;80.0;Boj;Isabelle;non collecte;V4TZ00000UY9XKZ;10000004779;True;1
+MG Formation CANONNE Isabelle Médecin généraliste BORMES-LES-MIMOSAS;;NOM;80.0;Lei;Isabelle;non collecte;V4TZ000019DCIPD;136361383;True;2
+MG Formation CANONNE Isabelle Médecin généraliste BORMES-LES-MIMOSAS;;NOM;80.0;Lee;Isabelle;non collecte;V4TZ00001847KGN;;True;3
+MG Formation DE FILIPPI Mireille Médecin généraliste OLLIOULES;;NOM;100.0;de Filippi;Mireille;non collecte;V4TZ00000UY6UB5;10003399374;True;1
+MG Formation DE FILIPPI Mireille Médecin généraliste OLLIOULES;;NOM;84.6;De Cal;Mireille;non collecte;V4TZ0000184B1A7;;True;2
+MG Formation DE FILIPPI Mireille Médecin généraliste OLLIOULES;;NOM;84.6;De Cal;Mireille;non collecte;V4TZ000019D8OV7;336782503;True;3
+MG Formation DESPLANCHES Agathe Médecin généraliste MARSEILLE;;NOM;100.0;Desplanches;Agathe;non collecte;V4TZ000018F4VQ4;10101896792;True;1
+MG Formation EL BILOUZI Morad Médecin généraliste MARSEILLE;;NOM;100.0;El Bilouzi;Morad;non collecte;V4TZ00001AIO7LR;10005851471;True;1
+MG Formation FAILLOT Marie-Charlotte Médecin généraliste OLLIOULES;;NOM;100.0;Marie;Charlotte;non collecte;V4TZ00001IEP63Q;10108006320;True;1
+MG Formation FAILLOT Marie-Charlotte Médecin généraliste OLLIOULES;;NOM;100.0;Faillot;Marie-Charlotte;non collecte;V4TZ00001EMW7ZK;10101667623;True;2
+MG Formation FAILLOT Marie-Charlotte Médecin généraliste OLLIOULES;;NOM;100.0;Faillot;Marie;non collecte;V4TZ00001BKIUVK;10008053976;True;3
+MG Formation FOULON Manon Médecin généraliste CARQUEIRANNE;;NOM;71.4;Cau;Manon;non collecte;V4TZ000019D9L7C;10109748946;False;1
+MG Formation GOMES Patricia Médecin généraliste LA SEYNE SUR MER;;NOM;76.2;Mena;Patricia;non collecte;V4TZ000019DD0WG;046039764;False;1
+MG Formation GUELFUCCI Pierre-Arnaud Médecin généraliste TOULON;;NOM;100.0;Arnaud;Pierre;non collecte;V4TZ00000VK0V4L;10002569860;True;1
+MG Formation GUELFUCCI Pierre-Arnaud Médecin généraliste TOULON;;NOM;100.0;Arnaud;Pierre;non collecte;V4TZ000019DB9DI;696907344;True;2
+MG Formation GUELFUCCI Pierre-Arnaud Médecin généraliste TOULON;;NOM;100.0;Toulon;Pierre;non collecte;V4TZ00000UY906D;10004356308;True;3
+MG Formation GUIDA Pierre Médecin généraliste SAINT-MANDRIER-SUR-MER;;NOM;77.4;Saint Pierre;Aurore;non collecte;V4TZ000019D8TTM;696244342;False;1
+MG Formation GUTIERREZ Denis Médecin généraliste TOULON;;NOM;100.0;Gutierrez;Denis;non collecte;V4TZ00000VJZWH7;;True;1
+https://d.docs.live.net/8e9ea45e9921cdc4/OncoUrovar 2024/UroPACA24;;NOM;43.8;Urhe de Ezcurra;Céline;non collecte;V4TZ00000UY903U;10000472109;False;1
+UroPACA24;;NOM;47.6;Urosevic;Zoran;non collecte;V4TZ00000VK0Q9I;10004009899;False;1
+Type présence NOM Prénom Spécialité Ville ou Société;;NOM;58.8;Ville;Noemie;non collecte;V4TZ04ASG5D3FVH;10109079110;False;1
+MG Formation LACAS Geneviève Médecin généraliste TOULON;;NOM;100.0;Lacas;Geneviève;non collecte;V4TZ00000UY7USW;10003298881;True;1
+MG Formation LACAS Geneviève Médecin généraliste TOULON;;NOM;81.8;Ros;Genevieve;non collecte;V4TZ000019DAHAM;346160039;True;2
+MG Formation LACAS Geneviève Médecin généraliste TOULON;;NOM;81.8;Roy;Geneviève;non collecte;V4TZ00001848QVQ;;True;3
+MG Formation LAURENT Philippe Médecin généraliste BORMES-LES-MIMOSAS;;NOM;100.0;Laurent;Philippe;non collecte;V4TZ00000VMWY6P;10001729861;True;1
+MG Formation LAURENT Philippe Médecin généraliste BORMES-LES-MIMOSAS;;NOM;100.0;Philippe;Laurent;non collecte;V4TZ0000184ESVY;;True;2
+MG Formation LAURENT Philippe Médecin généraliste BORMES-LES-MIMOSAS;;NOM;100.0;Laurent;Philippe;non collecte;V4TZ00000UY7SB5;10000877067;True;3
+MG Formation LE GLAUNEC Pascale Médecin généraliste TOULON;;NOM;87.0;Le Du;Pascale;non collecte;V4TZ000019DE7PC;226884583;True;1
+MG Formation LE GLAUNEC Pascale Médecin généraliste TOULON;;NOM;87.0;Le Du;Pascale;non collecte;V4TZ0000184AMZR;;True;2
+MG Formation LE GLAUNEC Pascale Médecin généraliste TOULON;;NOM;83.3;Le Tas;Pascale;non collecte;V4TZ00001849ARQ;;True;3
+MG Formation LEPENNETIER Claude Médecin généraliste LA GARDE;;NOM;100.0;Garde;Claude;non collecte;V4TZ00000UY8OA3;10001188639;True;1
+MG Formation MARIN Éva Médecin généraliste OLLIOULES;;NOM;69.2;Rabanal Marin;Eva;non collecte;V4TZ00000UY5XLR;10004153747;False;1
+MG Formation MAUREL Sandrine Médecin généraliste SOLLIÈS-TOUCAS;;NOM;80.0;Mas;Sandrine;non collecte;V4TZ000019D9FVA;10108615336;True;1
+MG Formation MAUREL Sandrine Médecin généraliste SOLLIÈS-TOUCAS;;NOM;80.0;Sol;Sandrine;non collecte;V4TZ00001848KVS;;True;2
+MG Formation MAUREL Sandrine Médecin généraliste SOLLIÈS-TOUCAS;;NOM;80.0;Sol;Sandrine;non collecte;V4TZ000019DC9MU;10104276216;True;3
+MG Formation MAURICE Nicole Médecin généraliste LE LUC;;NOM;100.0;Maurice;Nicole;non collecte;V4TZ00000UY7U5B;10003383626;True;1
+MG Formation MAURICE Nicole Médecin généraliste LE LUC;;NOM;81.8;Le Mer;Nicole;non collecte;V4TZ0000184A5RF;;True;2
+MG Formation MAURICE Nicole Médecin généraliste LE LUC;;NOM;81.8;Le Coq;Nicole;non collecte;V4TZ0000184D3I8;;True;3
+MG Formation PATRU Jean-Michel Médecin généraliste FEILLENS;;NOM;100.0;Michel;Jean;non collecte;V4TZ00000UY8EM3;10100405108;True;1
+MG Formation PATRU Jean-Michel Médecin généraliste FEILLENS;;NOM;100.0;Michel;Jean;non collecte;V4TZ00000UY5SUH;10002980349;True;2
+MG Formation PATRU Jean-Michel Médecin généraliste FEILLENS;;NOM;100.0;Michel;Jean;non collecte;V4TZ00000VJZOQW;10002886876;True;3
+MG Formation PERSONNIC Aurélie Médecin généraliste LE PRADET;;NOM;100.0;Le;Aurélie;non collecte;V4TZ04ASGDQPU54;10109039635;True;1
+MG Formation PERSONNIC Aurélie Médecin généraliste LE PRADET;;NOM;100.0;Personnic;Aurélie;non collecte;V4TZ00000UY5H04;10004397617;True;2
+MG Formation PERSONNIC Aurélie Médecin généraliste LE PRADET;;NOM;83.3;Le Mat;Aurelie;non collecte;V4TZ00001848HEI;;True;3
+MG Formation REICHENFELD Pascale Médecin généraliste LA SEYNE SUR MER;;NOM;77.8;Suc;Pascale;non collecte;V4TZ00001849QDT;;False;1
+MG Formation SAMAALI Sabrine Médecin généraliste LA GARDE;;NOM;73.7;Rafy;Sabrine;non collecte;V4TZ00001EMUDBG;10104183040;False;1
+MG Formation SAMBARINO Anne-Sophie Médecin généraliste LA SEYNE SUR MER;;NOM;100.0;Sambarino;Anne-Sophie;non collecte;V4TZ00000UY5JH0;10100916377;True;1
+MG Formation SAMBARINO Anne-Sophie Médecin généraliste LA SEYNE SUR MER;;NOM;87.0;Le Mer;Sophie;non collecte;V4TZ000011GJ989;;True;2
+MG Formation SAMBARINO Anne-Sophie Médecin généraliste LA SEYNE SUR MER;;NOM;84.6;Pol;Anne Sophie;non collecte;V4TZ000019D8A6I;596512426;True;3
+MG Formation SCOHY-SAVOIE Sylvie Médecin généraliste OLLIOULES;;NOM;100.0;Savoie;Sylvie;non collecte;V4TZ00000YVTZ4E;10003786943;True;1
+MG Formation SCOHY-SAVOIE Sylvie Médecin généraliste OLLIOULES;;NOM;80.0;Sa;Sylvie;non collecte;V4TZ000018ZIGCM;10108950832;True;2
+MG Formation TEBOULBI Sabrina Médecin généraliste PUGET VILLE;;NOM;78.0;Teboulbi-Khaldoun;Sabrina;non collecte;V4TZ00000VJZ400;10101154135;False;1
+MG Formation BELIN Thierry Médecin Gériatre HYÈRES LES PALMIERS;;NOM;100.0;Belin;Thierry;non collecte;V4TZ00000UY72DN;10002716511;True;1
+MG Formation BELIN Thierry Médecin Gériatre HYÈRES LES PALMIERS;;NOM;100.0;Belin;Thierry;non collecte;V4TZ000019DATM2;216905638;True;2
+MG Formation BELIN Thierry Médecin Gériatre HYÈRES LES PALMIERS;;NOM;100.0;Belin;Thierry;non collecte;V4TZ000019DC6WQ;436053953;True;3
+MG Formation PUJALTE Marc Oncologie médicale NICE;;NOM;77.4;Pujalte Martin;Marc;non collecte;V4TZ00001FIXV58;10101805546;False;1
+MG Formation CUTARELLA Christophe Psychiatre Addictologue MARSEILLE;;NOM;83.3;Mas;Christophe;non collecte;V4TZ000019DAEOY;10107675372;True;1
+MG Formation CUTARELLA Christophe Psychiatre Addictologue MARSEILLE;;NOM;80.0;Adam;Christophe;non collecte;V4TZ00000UY8LHK;10002817327;True;2
+MG Formation CUTARELLA Christophe Psychiatre Addictologue MARSEILLE;;NOM;80.0;Marc;Christophe;marc.christophe2@wanadoo.fr;V4TZ00000UY8ZF0;10001879955;True;3
+IDE Formation RICHARD Cédric Cadre de santé OLLIOULES;;NOM;100.0;Richard;Cédric;non collecte;V4TZ04ASGDJD2BZ;10103961503;True;1
+IDE Formation RICHARD Cédric Cadre de santé OLLIOULES;;NOM;100.0;Richard;Cedric;non collecte;V4TZ000018ZGLQO;10107555889;True;2
+IDE Formation RICHARD Cédric Cadre de santé OLLIOULES;;NOM;100.0;Richard;Cédric;non collecte;V4TZ000019DM35H;;True;3
+IDE Formation MANDART Aurélie Cadre infirmier Pôle onco/médecine LA SEYNE SUR MER;;NOM;77.8;Mai;Aurelie;non collecte;V4TZ00000VMWGDS;10000524487;False;1
+IDE Formation KERAVAL Nelly Coordinatrice de santé TOULON;;NOM;100.0;Keraval;Nelly;non collecte;V4TZ000019D8R4L;10006157829;True;1
+IDE Formation KERAVAL Nelly Coordinatrice de santé TOULON;;NOM;100.0;Keraval;Nelly;non collecte;V4TZ00001847PQ6;;True;2
+IDE Formation ROSSIGNOL Céciia Coordinatrice de santé RÉGION PACA;;NOM;75.0;Rossignol;Denis;non collecte;V4TZ00000UY7E35;10002634656;False;1
+IDE Formation TESSIER Ludivine Coordinatrice de santé TOULON;;NOM;100.0;Tessier;Ludivine;non collecte;V4TZ00001EMTPIB;10006172182;True;1
+IDE Formation TESSIER Ludivine Coordinatrice de santé TOULON;;NOM;80.0;Coq;Ludivine;non collecte;V4TZ00001EMU2ZA;10107972068;True;2
+IDE Formation LIOTARD Manon IDE ROUGIERS;;NOM;100.0;Liotard;Manon;non collecte;V4TZ00001848ZGX;;True;1
+IDE Formation LIOTARD Manon IDE ROUGIERS;;NOM;100.0;Liotard;Manon;non collecte;V4TZ000019DBCU4;10105121155;True;2
+IDE Formation ALONSO Hugo Infirmier OLLIOULES;;NOM;100.0;Alonso;Hugo;non collecte;V4TZ000019D8SAS;126759836;True;1
+IDE Formation ALONSO Hugo Infirmier OLLIOULES;;NOM;100.0;Alonso;Hugo;non collecte;V4TZ000018486X4;;True;2
+IDE Formation CURINGA Jérémy Infirmier NICE;;NOM;70.6;Cure;Jeremy;non collecte;V4TZ0000184E9QO;;False;1
+IDE Formation DUSSART Dany Infirmier CAGNES-SUR-MER;;NOM;100.0;Dussart;Dany;non collecte;V4TZ000018ZG61N;10107288028;True;1
+IDE Formation DUSSART Dany Infirmier CAGNES-SUR-MER;;NOM;100.0;Dussart;Dany;non collecte;V4TZ0000184CMQM;;True;2
+IDE Formation GROS Thomas Infirmier LA SEYNE SUR MER;;NOM;100.0;Gros;Thomas;non collecte;V4TZ04ASGCD6SAO;10107781725;True;1
+IDE Formation GROS Thomas Infirmier LA SEYNE SUR MER;;NOM;87.0;le Mer;Thomas;non collecte;V4TZ00000VMWZWR;10105018781;True;2
+IDE Formation MOLINES Fabien Infirmier OLLIOULES;;NOM;100.0;Molines;Fabien;non collecte;V4TZ04ASGD5QX63;10111589080;True;1
+IDE Formation SANCHEZ Joaquim Infirmier LA SEYNE SUR MER;;NOM;100.0;Sanchez;Joaquim;non collecte;V4TZ000019DBA04;10107949041;True;1
+IDE Formation SANCHEZ Joaquim Infirmier LA SEYNE SUR MER;;NOM;100.0;Sanchez;Joaquim;non collecte;V4TZ0000184CJGE;;True;2
+IDE Formation ABEJAN Océane Infirmière OLLIOULES;;NOM;100.0;Abejan;Océane;non collecte;V4TZ0000184EBEC;;True;1
+IDE Formation ABEJAN Océane Infirmière OLLIOULES;;NOM;100.0;Abejan;Océane;non collecte;V4TZ000019DD40R;10103432489;True;2
+IDE Formation ANTONIN Christel Infirmière CARQUEIRANNE;;NOM;72.7;Cabot;Christel;non collecte;V4TZ000019DDNUH;10107398835;False;1
+IDE Formation ARFI Johanna Infirmière NICE;;NOM;100.0;Arfi;Johanna;non collecte;V4TZ04ASG778UAY;10109875582;True;1
+IDE Formation ARFI Johanna Infirmière NICE;;NOM;100.0;Arfi;Johanna;non collecte;V4TZ000018485OY;;True;2
+IDE Formation BAHLOUL Sara Infirmière MARSEILLE;;NOM;66.7;Bahloul;Maryam;non collecte;V4TZ00001848VE3;;False;1
+IDE Formation BAIDAL Mélodie Infirmière TOULON;;NOM;100.0;Baidal;Melodie;non collecte;V4TZ00001EMTXBE;10006183916;True;1
+IDE Formation BANCHIERI Laura Infirmière OLLIOULES;;NOM;100.0;Banchieri;Laura;non collecte;V4TZ000019DDENT;10103346184;True;1
+IDE Formation BANCHIERI Laura Infirmière OLLIOULES;;NOM;100.0;Banchieri;Laura;non collecte;V4TZ0000184AGVB;;True;2
+IDE Formation BAUDIN Maëva Infirmière GERGY;;NOM;66.7;Fons;Maeva;non collecte;V4TZ00001847WS5;;False;1
+IDE Formation BAZINE Sabine Infirmière MIMET;;NOM;100.0;Bazine;Sabine;non collecte;V4TZ000011GJWRP;10102519930;True;1
+https://d.docs.live.net/8e9ea45e9921cdc4/OncoUrovar 2024/UroPACA24;;NOM;43.8;Urhe de Ezcurra;Céline;non collecte;V4TZ00000UY903U;10000472109;False;1
+UroPACA24;;NOM;47.6;Urosevic;Zoran;non collecte;V4TZ00000VK0Q9I;10004009899;False;1
+Type présence NOM Prénom Spécialité Ville ou Société;;NOM;58.8;Ville;Noemie;non collecte;V4TZ04ASG5D3FVH;10109079110;False;1
+IDE Formation BELLILCHI Florence Infirmière MARSEILLE;;NOM;100.0;Bellilchi;Florence;non collecte;V4TZ000018ZHCW8;10102625109;True;1
+IDE Formation BELLILCHI Florence Infirmière MARSEILLE;;NOM;80.0;Bes;Florence;non collecte;V4TZ0000184AUOQ;;True;2
+IDE Formation BELLILCHI Florence Infirmière MARSEILLE;;NOM;80.0;Bes;Florence;non collecte;V4TZ000018ZIB57;10106677387;True;3
+IDE Formation BOUACHIR Inès Infirmière TOULON;;NOM;72.7;Ré;Inès;non collecte;V4T00000001S163;10101907813;False;1
+IDE Formation BOURHIS Patricia Infirmière TOULON;;NOM;100.0;Bourhis;Patricia;non collecte;V4TZ00000VJZK05;10103786116;True;1
+IDE Formation BOURHIS Patricia Infirmière TOULON;;NOM;100.0;Bourhis;Patricia;non collecte;V4TZ0000184EIM0;;True;2
+IDE Formation BOURHIS Patricia Infirmière TOULON;;NOM;80.0;Boy;Patricia;non collecte;V4TZ0000184DRKH;;True;3
+IDE Formation CASTINEL Céline Infirmière ROUGIERS;;NOM;100.0;Castinel;Celine;non collecte;V4TZ00001848K9V;;True;1
+IDE Formation CASTINEL Céline Infirmière ROUGIERS;;NOM;100.0;Castinel;Celine;non collecte;V4TZ000019D91MQ;10105276157;True;2
+IDE Formation CREPILLON Cynthia Infirmière OLLIOULES;;NOM;100.0;Crepillon;Cynthia;non collecte;V4TZ0000184CUOS;;True;1
+IDE Formation CREPILLON Cynthia Infirmière OLLIOULES;;NOM;100.0;Crepillon;Cynthia;non collecte;V4TZ000019DEZ6E;10107763228;True;2
+IDE Formation DELON Maël Infirmière TOULON;;NOM;100.0;Delon;Mael;non collecte;V4TZ00001I2ZSN1;10109190594;True;1
+IDE Formation DUFOUR Jennifer Infirmière LA SEYNE SUR MER;;NOM;100.0;Dufour;Jennifer;non collecte;V4TZ00001IEGBGF;10104297378;True;1
+IDE Formation DUFOUR Jennifer Infirmière LA SEYNE SUR MER;;NOM;100.0;Dufour;Jennifer;non collecte;V4TZ0000184DDKV;;True;2
+IDE Formation DUFOUR Jennifer Infirmière LA SEYNE SUR MER;;NOM;100.0;Dufour;Jennifer;non collecte;V4TZ000019DC6B6;036067650;True;3
+IDE Formation DUSSART Mathilde Infirmière NICE;;NOM;80.0;Duc;Mathilde;non collecte;V4TZ00001F8SCHM;10105306186;True;1
+IDE Formation DUSSART Mathilde Infirmière NICE;;NOM;80.0;Duc;Mathilde;non collecte;V4TZ0000184F3DS;;True;2
+IDE Formation DUSSART Mathilde Infirmière NICE;;NOM;80.0;Foy;Mathilde;non collecte;V4TZ00001C2XVUB;10102181996;True;3
+IDE Formation EL GUETTARI Laïla Infirmière LA SEYNE SUR MER;;NOM;100.0;El Guettari;Laila;non collecte;V4TZ000018ZFEJV;10103722582;True;1
+IDE Formation ESTRADA Céline Infirmière LA SEYNE SUR MER;;NOM;100.0;Estrada;Celine;non collecte;V4TZ000019D9KQT;756220109;True;1
+IDE Formation ESTRADA Céline Infirmière LA SEYNE SUR MER;;NOM;100.0;Estrada;Celine;non collecte;V4TZ000018ZIG6D;10102547915;True;2
+IDE Formation ESTRADA Céline Infirmière LA SEYNE SUR MER;;NOM;100.0;Estrada;Celine;non collecte;V4TZ00001I9KRQH;10109324961;True;3
+IDE Formation GASMI Myriam Infirmière MARSEILLE;;NOM;75.0;Mas;Myriam;non collecte;V4TZ000019D9VB5;716067012;False;1
+IDE Formation GIANGRECO Alexia Infirmière TOULON;;NOM;75.0;Kuc;Alexia;non collecte;V4TZ000018ZEWVW;756620365;False;1
+IDE Formation HAMIDA Johanna Infirmière SAINT-LAURENT-DU-VAR;;NOM;100.0;Laurent;Johanna;non collecte;V4TZ00001EMU1LJ;10104067078;True;1
+IDE Formation HAMIDA Johanna Infirmière SAINT-LAURENT-DU-VAR;;NOM;100.0;Laurent;Johanna;non collecte;V4TZ00000UY7Q86;10000116326;True;2
+IDE Formation HAMIDA Johanna Infirmière SAINT-LAURENT-DU-VAR;;NOM;100.0;Laurent;Johanna;non collecte;V4TZ0000184DNW9;;True;3
+IDE Formation HEUB Chloé Infirmière SIX-FOURS-LES-PLAGES;;NOM;100.0;Heub;Chloe;non collecte;V4TZ00001EMTSLG;;True;1
+IDE Formation HUGON Mila Infirmière NICE;;NOM;62.5;Hugon;Julie;non collecte;V4TZ000018EXECW;10107552811;False;1
+IDE Formation KOTTÉ Murielle Infirmière HYÈRES LES PALMIERS;;NOM;100.0;Kotte;Murielle;non collecte;V4TZ000018ZFEOB;10105585615;True;1
+IDE Formation KOTTÉ Murielle Infirmière HYÈRES LES PALMIERS;;NOM;80.0;Paz;Murielle;non collecte;V4TZ0000184DFY5;;True;2
+IDE Formation KOTTÉ Murielle Infirmière HYÈRES LES PALMIERS;;NOM;80.0;Paz;Murielle;non collecte;V4TZ000019DDKVS;10105014632;True;3
+IDE Formation LEWANDOWSKI Emeline Infirmière NICE;;NOM;100.0;Lewandowski;Emeline;non collecte;V4TZ00001EMTKJL;10106791568;True;1
+IDE Formation LEWANDOWSKI Emeline Infirmière NICE;;NOM;81.5;Lewandowski;Marc;non collecte;V4TZ00000UY6YN9;10001831030;True;2
+IDE Formation LOUETTE Virginie Infirmière SIX-FOURS-LES-PLAGES;;NOM;100.0;Louette;Virginie;non collecte;V4TZ000018ZGKUS;10103715479;True;1
+IDE Formation LOUETTE Virginie Infirmière SIX-FOURS-LES-PLAGES;;NOM;84.2;Le;Virginie;non collecte;V4TZ00000UY9JCN;;True;2
+IDE Formation LOUETTE Virginie Infirmière SIX-FOURS-LES-PLAGES;;NOM;80.0;Ple;Virginie;non collecte;V4TZ04ASG6DTNYM;10109618768;True;3
+IDE Formation MAACHI Dounia Infirmière LA CRAU;;NOM;70.6;Ladi;Dounia;non collecte;V4TZ04ASGAO3AQD;;False;1
+IDE Formation MANIN Isabelle Infirmière CARNOULES;;NOM;100.0;Manin;Isabelle;non collecte;V4TZ000018ZH6UR;10103720198;True;1
+IDE Formation MANIN Isabelle Infirmière CARNOULES;;NOM;84.2;Ma;Isabelle;non collecte;V4TZ00001EMU84D;10103139977;True;2
+IDE Formation MANIN Isabelle Infirmière CARNOULES;;NOM;80.0;Foy;Isabelle;non collecte;V4TZ000011GJS4L;;True;3
+IDE Formation MARIANI Méline Infirmière AUBAGNE;;NOM;66.7;Masuy;Meline;non collecte;V4TZ00001GNB5H0;10102102331;False;1
+IDE Formation MASSE Juliette Infirmière OLLIOULES;;NOM;100.0;Masse;Juliette;non collecte;V4TZ000018ZEX0F;10105920903;True;1
+IDE Formation MASSE Juliette Infirmière OLLIOULES;;NOM;100.0;Masse;Juliette;non collecte;V4TZ000018ZF593;10102589529;True;2
+IDE Formation MASSE Juliette Infirmière OLLIOULES;;NOM;100.0;Masse;Juliette;non collecte;V4TZ00000VJZ15Q;10100827616;True;3
+IDE Formation MEIRIES Françoise Infirmière LA MOUTONNE / LA CRAU;;NOM;81.8;Lac;Francoise;non collecte;V4TZ000018ZFAWE;756143988;True;1
+IDE Formation MEIRIES Françoise Infirmière LA MOUTONNE / LA CRAU;;NOM;81.8;Lac;Francoise;non collecte;V4TZ00001848HZN;;True;2
+IDE Formation MONTIER Mélanie Infirmière TOULON;;NOM;82.4;Vo;Melanie;non collecte;V4TZ000018ZGGI0;756394441;True;1
+IDE Formation MULLER Mélanie Infirmière OLLIOULES;;NOM;100.0;Muller;Melanie;non collecte;V4TZ000018ZGC9H;10103963715;True;1
+IDE Formation MULLER Mélanie Infirmière OLLIOULES;;NOM;100.0;Muller;Melanie;non collecte;V4TZ0000184BWNX;;True;2
+IDE Formation MULLER Mélanie Infirmière OLLIOULES;;NOM;100.0;Muller;Mélanie;non collecte;V4TZ00000VCHABF;10102022240;True;3
+IDE Formation NEGRELLO Alix Infirmière LA CRAU;;NOM;66.7;Negrello;Laurent;non collecte;V4TZ00000UY7IPU;10003065686;False;1
+IDE Formation NGUYEN-FEDELICH Nadine Infirmière MARSEILLE;;NOM;100.0;Nguyen Fedelich;Nadine;non collecte;V4TZ000018ZGLIW;10102691788;True;1
+IDE Formation NOTTOLI Jessica Infirmière NICE;;NOM;100.0;Jessica;Nottoli;non collecte;V4TZ00001H0PGLQ;10105218613;True;1
+IDE Formation NOTTOLI Jessica Infirmière NICE;;NOM;82.4;No;Jessica;non collecte;V4TZ00000YDXW8Z;;True;2
+IDE Formation PANCRAZI Lia Infirmière SAINT-LAURENT-DU-VAR;;NOM;100.0;Pancrazi;Lia;non collecte;V4TZ00001HVC4H2;10108927921;True;1
+IDE Formation PANCRAZI Lia Infirmière SAINT-LAURENT-DU-VAR;;NOM;86.7;Saint-laurent;Guy;non collecte;V4TZ00001F8S2M5;10105871262;True;2
+IDE Formation PANCRAZI Lia Infirmière SAINT-LAURENT-DU-VAR;;NOM;83.9;Saint Beat;Laurent;non collecte;V4TZ00000UY8I4Y;10002823044;True;3
+IDE Formation RAKOTONDRANAIVO Candice Infirmière MARSEILLE;;NOM;100.0;Rakotondranaivo;Candice;non collecte;V4TZ00001846CVT;;True;1
+IDE Formation ROMAIN Melinda Infirmière TOULON;;NOM;100.0;Romain;Melinda;non collecte;V4TZ00001EMTZU1;10006187503;True;1
+IDE Formation ROUDAUT Noella Infirmière LA SEYNE SUR MER;;NOM;100.0;Roudaut;Noella;non collecte;V4TZ00001EMU0TR;10106838229;True;1
+IDE Formation ROUQUETTE Catherine Infirmière CANNES;;NOM;81.8;Bas;Catherine;non collecte;V4TZ000018ZGXBN;696216381;True;1
+IDE Formation ROUQUETTE Catherine Infirmière CANNES;;NOM;81.8;Roy;Catherine;non collecte;V4TZ0000184C4CN;;True;2
+IDE Formation ROUQUETTE Catherine Infirmière CANNES;;NOM;81.8;Peu;Catherine;non collecte;V4TZ000018ZEWM1;236018305;True;3
+IDE Formation RUIZ Laura Infirmière SAINT-LAURENT-DU-VAR;;NOM;100.0;Ruiz;Laurent;non collecte;V4TZ000015IMTZM;10101932563;True;1
+IDE Formation RUIZ Laura Infirmière SAINT-LAURENT-DU-VAR;;NOM;100.0;Ruiz;Laurent;non collecte;V4TZ00000VK11SA;;True;2
+IDE Formation RUIZ Laura Infirmière SAINT-LAURENT-DU-VAR;;NOM;100.0;Ruiz;Laura;non collecte;V4TZ00001FWQOOC;10105228208;True;3
+IDE Formation SOYEZ-CARLOT Ophélia Infirmière SIX-FOURS-LES-PLAGES;;NOM;66.7;Sohier;Ophélia;non collecte;V4TZ0000184801H;;False;1
+IDE Formation TILLIER Lobke Infirmière;;NOM;70.0;Tillier;Agnes;non collecte;V4TZ000018ZFXNX;296622798;False;1
+https://d.docs.live.net/8e9ea45e9921cdc4/OncoUrovar 2024/UroPACA24;;NOM;43.8;Urhe de Ezcurra;Céline;non collecte;V4TZ00000UY903U;10000472109;False;1
+UroPACA24;;NOM;47.6;Urosevic;Zoran;non collecte;V4TZ00000VK0Q9I;10004009899;False;1
+Type présence NOM Prénom Spécialité Ville ou Société;;NOM;58.8;Ville;Noemie;non collecte;V4TZ04ASG5D3FVH;10109079110;False;1
+IDE Formation ZMINKA Anaïs Infirmière TOULON;;NOM;100.0;Zminka;Anais;non collecte;V4TZ04ASGCDEZ73;10108931121;True;1
+IDE Formation ZONATO Audrey Infirmière OLLIOULES;;NOM;80.0;Uk;Audrey;non collecte;V4TZ000015V8GKV;10101723426;True;1
+IDE Formation MALAVAL Nathalie Responsable Unités de soins HYÈRES LES PALMIERS;;NOM;81.5;De Pina;Nathalie;non collecte;V4TZ000019DBCF2;926889080;True;1
+IDE Formation MALAVAL Nathalie Responsable Unités de soins HYÈRES LES PALMIERS;;NOM;80.0;Pal;Nathalie;non collecte;V4TZ000019DEV1Q;116424136;True;2
+IDE Formation MALAVAL Nathalie Responsable Unités de soins HYÈRES LES PALMIERS;;NOM;80.0;Dey;Nathalie;n.dey@ch-hautbugey.fr;V4TZ00000UY608N;10001795987;True;3
+IDE Formation NGO MONTEIRO Nicolas Stomathérapeute LILIAL;;NOM;100.0;Monteiro;Nicolas;non collecte;V4TZ00001AINPSP;10005927206;True;1
+IDE Formation NGO MONTEIRO Nicolas Stomathérapeute LILIAL;;NOM;83.3;Ngo Monteiro E Silva;Nicolas;non collecte;V4TZ000018ZHOIK;10102697462;True;2
+IDE Formation NGO MONTEIRO Nicolas Stomathérapeute LILIAL;;NOM;82.4;Li;Nicolas;non collecte;V4TZ000018ZFUNW;10103270707;True;3
+IDE Formation RUEFLY-DARBOIS Anne Stomathérapeute SAINT-LAURENT-DU-VAR;;NOM;100.0;Laurent;Anne;non collecte;V4TZ000019D90PN;916006059;True;1
+IDE Formation RUEFLY-DARBOIS Anne Stomathérapeute SAINT-LAURENT-DU-VAR;;NOM;100.0;Laurent;Anne;non collecte;V4TZ00001847VXB;;True;2
+IDE Formation RUEFLY-DARBOIS Anne Stomathérapeute SAINT-LAURENT-DU-VAR;;NOM;100.0;Laurent;Anne;non collecte;V4TZ00001849WYU;;True;3
+https://d.docs.live.net/8e9ea45e9921cdc4/OncoUrovar 2024/UroPACA24;;NOM;43.8;Urhe de Ezcurra;Céline;non collecte;V4TZ00000UY903U;10000472109;False;1
